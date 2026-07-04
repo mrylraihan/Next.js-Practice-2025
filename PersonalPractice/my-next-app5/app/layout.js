@@ -35,8 +35,20 @@ export default function RootLayout({ children }) {
 					<Link href={'/reducer'}>
 						<p>reducer</p>
 					</Link>
+					<Link href={'/reducer2'}>
+						<p>reducer2</p>
+					</Link>
 					<Link href={'/formhook'}>
 						<p>formhook</p>
+					</Link>
+					<Link href={'/formhook2'}>
+						<p>formhook2</p>
+					</Link>
+					<Link href={'/formhook3'}>
+						<p>formhook3</p>
+					</Link>
+					<Link href={'/reduceTodo'}>
+						<p>reduceTodo</p>
 					</Link>
 				</main>
 				{children}

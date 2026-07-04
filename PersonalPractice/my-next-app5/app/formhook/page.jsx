@@ -7,7 +7,7 @@ const actionHandler = (state, formData)=>{
     console.log(data)
     return data
 }
-function page() {
+function FormHook() {
     const [data, action] = useActionState(actionHandler, initial)
     console.log(data)
   return (
@@ -26,4 +26,4 @@ function page() {
   )
 }
 
-export default page
+export default FormHook
