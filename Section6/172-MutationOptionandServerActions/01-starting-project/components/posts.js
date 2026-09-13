@@ -2,6 +2,7 @@ import { formatDate } from '@/lib/format';
 import LikeButton from './like-icon';
 
 function Post({ post }) {
+  console.log("post",post)
   return (
     <article className="post">
       <div className="post-image">

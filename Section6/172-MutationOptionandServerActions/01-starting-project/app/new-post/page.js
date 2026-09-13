@@ -7,7 +7,7 @@ import { redirect } from "next/navigation"
 
 export default function NewPostPage() {
 	// Server Action
-	async function createPost(state, formData) {
+	async function createPost(prevState, formData) {
 		'use server'
 		const data = Object.fromEntries(formData)
 		console.log(data)
