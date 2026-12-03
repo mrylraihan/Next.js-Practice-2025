@@ -38,7 +38,7 @@ function TestForm6() {
 			e.preventDefault()
 			dispatch({type: "FLN"})
 		}}>
-			<lable>
+			<label>
 				First Name:
 				<input
 					id='FN'
@@ -47,8 +47,8 @@ function TestForm6() {
 					value={nameState.firstName}
 					onChange={nameHandler}
 					/>
-			</lable>
-			<lable>
+			</label>
+			<label>
 				Last Name:
 				<input
 					id='LN'
@@ -57,7 +57,7 @@ function TestForm6() {
 					value={nameState.lastName}
 					onChange={nameHandler}
 					/>
-			</lable>
+			</label>
 			<button>submit</button>
 		</form>
 	</>
