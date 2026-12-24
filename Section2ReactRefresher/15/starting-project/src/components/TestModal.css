@@ -1,0 +1,28 @@
+/* covers the whole page */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+}
+
+/* the box in the middle */
+.modal {
+  background: white;
+  width: min(90%, 400px);
+  height: 250px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal button {
+  padding: 10px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+}

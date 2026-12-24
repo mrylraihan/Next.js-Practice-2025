@@ -1,13 +1,16 @@
 import { useState } from "react";
 import Post from "./components/Post";
+import TestModal from "./components/TestModal";
 
 function App() {
-  const [toggle, setToggle] = useState(true);
+	const [isOPen, setIsOpen] = useState(false);
+
   return (
 		<div>
 			<h1>Hello World!</h1>
-			<button onClick={() => setToggle(!toggle)}>Toggle</button>
-			{toggle && <Post/>}
+			{isOPen && <TestModal setIsOpen={setIsOpen} />}
+			<button onClick={() => setIsOpen(!isOPen)}>Show modal</button>
+			<Post/>
 		</div>
 	)
 }
